@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>v04_Simulasi Jadwal Posting</title>
+<meta name="description" content="Simulasi interaktif untuk menyebar deal brand, acara, konten pribadi, dan hari iklan dalam 4 minggu.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffd0d9">
+<link rel="icon" href="ikon.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Figtree:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="gaya.css">
+</head>
+<body>
+<header>
+<h1>Dua deal datang bersamaan. Kamu taruh di mana?</h1>
+<p><span>Coba jalani satu bulan contoh. Ada pesan brand, undangan acara, dan anggaran iklan yang pas-pasan. Kamu yang memilih, kalendernya ikut berubah, dan kamu langsung lihat akibatnya.</span></p>
+<nav aria-label="Bagian halaman"><a href="#cerita">Cerita sebulan</a><a href="#kalenderku">Kalenderku sendiri</a><a href="#kebiasaan">Cara pakai tiap minggu</a><a href="#batas">Yang belum terjawab</a></nav>
+</header>
+<section id="cerita" style="padding-top:18px">
+<div class="two" id="main">
+<div><div id="cal1"></div><p class="s" id="nb">Tanggal, brand, dan pesan di bagian ini contoh cerita. Batas 2 reel seminggu, rata-rata interaksi, dan tarif iklan berasal dari wawancara dan rata-rata 10 reel seorang content creator.</p></div>
+<div id="step" aria-live="polite"></div>
+</div>
+</section>
+<section id="kalenderku" class="white">
+<h2>Sekarang pakai jadwalmu sendiri</h2>
+<p><span>Isi tanggal yang diminta brand. Jadwalnya langsung dihitung. Isian awal di bawah adalah bulan contoh, silakan ganti atau kosongkan.</span></p>
+<div class="two" id="pl">
+<div>
+<div class="set"><label>Mulai Senin<input type="date" id="mulai"></label><label>Anggaran iklan (Rp)<input type="number" id="angg" min="0" step="1000" inputmode="numeric" placeholder="kosong = bebas"></label><label>Tarif iklan per hari<input type="number" id="tarif" min="0" step="1000" inputmode="numeric"></label></div>
+<h3>Deal brand</h3><div id="deals"></div><div class="rowb"><button id="addD">Tambah deal</button></div>
+<h3 style="margin-top:22px">Undangan acara</h3><div id="visits"></div><div class="rowb"><button id="addV">Tambah acara</button></div>
+<h3 style="margin-top:22px">Aturanmu</h3>
+<label class="cek"><input type="checkbox" id="k3">Bulan ini aku sanggup 3 reel seminggu</label>
+<label class="cek"><input type="checkbox" id="lon">Konten pribadi tetap boleh walau minggu itu ada acara</label>
+<div class="rowb"><button id="undo" disabled>Batalkan perubahan</button><button id="kos">Kosongkan</button><button id="con">Pakai contoh lagi</button></div>
+</div>
+<div id="out" aria-live="polite"></div>
+</div>
+</section>
+<section id="kebiasaan">
+<h2>Cukup empat kebiasaan kecil</h2>
+<div class="four">
+<div><h3>Saat brand mengirim pesan</h3><p>Buka kalender dulu sebelum menjawab “bisa”. Kalau minggu itu sudah ada deal, tanya apakah boleh seminggu lebih awal atau lebih lambat.</p></div>
+<div><h3>Di awal minggu</h3><p>Lihat tempat yang masih kosong. Ada undangan acara? Pakai untuk itu. Tidak ada? Isi satu konten pribadi, atau istirahat kalau memang perlu.</p></div>
+<div><h3>Saat memasang iklan</h3><p>Mulai dari 1 hari per deal. Catat jumlah interaksi tepat sebelum iklan mulai dan setelah iklan selesai.</p></div>
+<div><h3>Setelah reel tayang</h3><p>Tulis di Notes: tanggal, jam unggah, jenis konten, jendela dari brand, dan biaya iklan. Catatan jam inilah yang selama ini belum ada.</p></div>
+</div>
+</section>
+<section id="batas" class="white">
+<h2>Yang belum bisa dijawab</h2>
+<div class="two">
+<ul>
+<li><b>Jam dan hari terbaik.</b> Belum ada catatan jam unggah, jadi halaman ini hanya memilih minggu.</li>
+<li><b>Apakah iklan benar-benar menambah interaksi.</b> Hasil iklan dan hasil alami masih tercampur. Coba buka tab “Iklan” di Insights.</li>
+<li><b>Berapa tepatnya interaksi satu reel.</b> Tebakannya meleset rata-rata 20% per reel. Pakai angkanya untuk membandingkan rencana, jangan sebagai ramalan.</li>
+</ul>
+<ul>
+<li><b>Batas 2 reel seminggu.</b> Di sini batas itu dianggap mencakup brand, acara, dan pribadi sekaligus. Kalau batasmu berbeda, hasilnya ikut berubah.</li>
+<li><b>Acara atau konten pribadi?</b> Di data 10 reel, konten pribadi menang di interaksi, tetapi acara menang di follower baru. Datanya baru 5 reel, jadi ikuti tujuanmu.</li>
+<li><b>Capek, anak sakit, dan hari yang berantakan.</b> Hitungan ini tidak tahu itu. Keputusan akhirnya tetap di tanganmu.</li>
+</ul>
+</div>
+</section>
+<footer class="s"><p>Interaksi = suka + komentar + posting ulang + bagikan + simpan. Rata-rata per reel: brand 1.828, pribadi 1.601, acara 747. Isian tersimpan hanya di browser ini dan tidak dikirim ke mana pun.</p></footer>
+<script src="mesin.js"></script>
+<script src="aplikasi.js"></script>
+</body>
+</html>
