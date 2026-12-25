@@ -71,3 +71,7 @@ textarea{width:100%;min-height:150px;font:15px/1.5 Figtree,sans-serif;border-rad
 @media(max-width:560px){.cal{padding:14px 10px}.wk{gap:5px}.sl{font-size:13px;min-height:66px}.set{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 .stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1.5px solid var(--line)}.stack td,.stack th{border:0;padding:2px 0}.stack td::before{content:attr(data-l) ": ";font-weight:600;color:var(--mut)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.situs{display:flex;gap:4px;overflow-x:auto;background:var(--btn);padding:4px max(4vw,8px)}
+.situs a{flex:none;color:var(--btt);text-decoration:none;font-weight:600;padding:10px 12px;border-radius:10px}
+.situs a[aria-current]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:3px}
+@media(max-width:480px){.situs a{font-size:15px;padding:10px 8px}}

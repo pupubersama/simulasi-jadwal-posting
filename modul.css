@@ -1,0 +1,67 @@
+/* Halaman modul dan dampak. Warna dan huruf dasar ada di gaya.css */
+.ibarat{border-radius:12px;background:var(--soft);padding:10px 14px;margin:0 0 12px;max-width:68ch}
+.ibarat::before{content:"Ibaratnya: ";font-weight:700}
+.white .ibarat{background:var(--soft)}
+section:not(.white) .ibarat{background:var(--pap)}
+.pilih{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}.pilih b{flex:0 0 140px}
+.pilih button{width:52px;padding:0}
+button[aria-pressed=true]{background:var(--btn);color:var(--btt);border-color:var(--btn)}
+.kompor{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;background:var(--ink);border-radius:18px;padding:16px;margin:14px 0}
+.kompor .sl{min-height:104px;margin:0;font-size:17px;border-radius:50%/42%}
+.kompor .no{border-color:var(--bg);color:var(--bg)}
+.hitung{font:700 22px/1.25 "Baloo 2",Figtree,sans-serif;margin:0 0 6px}
+.kamus th{white-space:nowrap;padding-right:16px}
+.peta{border:2px dashed var(--mut);border-radius:18px;padding:14px;display:grid;gap:10px;position:relative}
+.peta>small{font-weight:700}
+.peta button{background:var(--pap);width:100%}
+.peta .env{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.peta .env.t{grid-template-columns:repeat(3,minmax(0,1fr))}.peta .env button{font-size:15px;padding:8px 6px}
+.peta .dlm{background:var(--soft);border:2.5px solid var(--ink);border-radius:16px;padding:12px;display:grid;gap:8px}
+.peta .dlm small{font-weight:700}
+.peta .pn{text-align:center;line-height:1;font-weight:700}
+.peta #bk{border-style:dashed}
+.peta button[aria-pressed=true]{background:var(--btn);color:var(--btt)}
+.ket{background:var(--soft);border-radius:16px;padding:18px}section:not(.white) .ket{background:var(--pap)}
+.ket .ibarat{background:none;padding:0}section .ket .ibarat{background:none}
+.saring{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 18px}
+.par{border-top:1.5px solid var(--line);padding:16px 0;display:grid;grid-template-columns:120px minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:6px 24px}
+.par .sim{font-size:26px;line-height:1.2}.par h3{margin:0 0 4px}.par p{margin:0 0 6px}
+.par .nl{font:700 20px/1.15 "Baloo 2",Figtree,sans-serif}
+.par.v .sim,.par.v h3{color:var(--br)}
+.lapis{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(18px,3vw,44px);border-top:1.5px solid var(--line);padding:26px 0;align-items:start}
+.rumus{background:var(--soft);border-radius:16px;padding:14px 18px}
+.katex-display{overflow-x:auto;overflow-y:hidden;margin:.7em 0!important;padding:2px 0}.katex{font-size:1.12em}
+.katex-display>.katex{white-space:nowrap}
+dl{margin:10px 0 0;font-size:15px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px}dt{font-weight:700}dd{margin:0}
+.lapis ul{margin-bottom:12px}
+.tiga{grid-template-columns:repeat(3,minmax(0,1fr))}.tiga b{font:700 21px "Baloo 2",Figtree,sans-serif}
+#pohon{overflow-x:auto}#pohon svg{display:block;width:100%;min-width:320px;max-width:560px}
+#pohon text{font:600 13px Figtree,sans-serif;fill:var(--ink)}
+#lab label{margin-top:12px;font-size:16px}#lab output{font-weight:700}
+input[type=range]{padding:0;border:0;background:none;accent-color:var(--br);width:100%}
+.il{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) minmax(0,1.2fr);gap:4px 24px;border-top:1.5px solid var(--line);padding:14px 0}.il h3{margin:0;font-size:19px}.il p{margin:0}
+.st{display:inline-block;font-size:14px;font-weight:700;border-radius:99px;padding:2px 10px;margin-top:6px;background:var(--pr);color:#08221c}.st.x{background:none;border:1.5px solid var(--mut);color:var(--mut)}
+#ilist h2,#plist h2{font-size:24px;margin-top:26px}
+.kodes article{border-top:1.5px solid var(--line);padding:22px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(16px,3vw,36px)}
+.kodes h4{margin:12px 0 4px;font-size:15px}
+pre{margin:0;overflow-x:auto;background:var(--pap);border-radius:14px;padding:14px;font:14px/1.55 ui-monospace,Menlo,Consolas,monospace}
+.kd{position:relative}.kd pre{background:#2b1230;color:#ffeaf0;padding-top:58px}.kd i{font-style:normal;color:#f7b48e}
+.kd button{position:absolute;top:8px;right:8px;color:#ffeaf0;border-color:#ffeaf0}
+code{font:14px ui-monospace,Menlo,Consolas,monospace}
+.q{border-top:1.5px solid var(--line);padding:18px 0}.q .op button{background:var(--pap)}
+.q .op button.bn{background:var(--pr);color:#08221c;border-color:var(--pr)}.q .op button.sl2{border-color:var(--bad);color:var(--bad)}.q .op button:disabled{opacity:1}
+.skor{font:700 24px "Baloo 2",Figtree,sans-serif}
+.tb{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:12px;background:var(--btn);color:var(--btt);font-weight:600;text-decoration:none}
+/* dampak */
+.angka{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:18px 0}.angka b{display:block;font:700 clamp(30px,5vw,46px)/1 "Baloo 2",Figtree,sans-serif}
+.dua{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.kol{display:flex;align-items:flex-end;gap:10px;height:190px;border-bottom:2px solid var(--ink)}
+.kol button{flex:1;padding:0;border:0;border-radius:8px 8px 0 0;background:var(--line);display:flex;align-items:flex-start;justify-content:center;font-weight:700;min-height:26px;padding-top:4px}
+.kol button[aria-pressed=true]{background:var(--br);color:#fff}
+.kolx{display:flex;gap:10px;font-size:14px;margin-top:4px}.kolx span{flex:1;text-align:center}
+.dmp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) minmax(0,1.2fr);gap:6px 28px;border-top:1.5px solid var(--line);padding:18px 0}.dmp p{margin:0}
+.yk{font-size:14px;font-weight:700}
+.putar{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:a}.putar li{background:var(--soft);border-radius:16px;padding:16px;position:relative}.putar h3{margin-bottom:4px}
+@media(max-width:820px){.par{grid-template-columns:74px minmax(0,1fr)}.par>*{grid-column:2}.par .sim{grid-column:1;grid-row:1/span 3}.lapis,.kodes article,.il,.dmp,.tiga{grid-template-columns:minmax(0,1fr)}.putar{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.pilih b{flex:1 0 100%}.angka,.dua,.putar{grid-template-columns:minmax(0,1fr)}.rumus{padding:12px;margin-inline:-6px}.katex{font-size:1.02em}.kamus th{white-space:normal}.angka{gap:12px}}
+.kol .nol:not([aria-pressed=true]){background:none}
+section a:not(.tb){color:var(--ink);font-weight:600}
